@@ -1,0 +1,5 @@
+export { Hero } from './hero'
+export { FeaturedProjects } from './featured-projects'
+export { Skills } from './skills'
+export { SocialProof } from './social-proof'
+export { CTA } from './cta'

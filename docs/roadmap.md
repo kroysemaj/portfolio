@@ -2,7 +2,6 @@
 
 **Version:** 1.1
 **Last Updated:** 2026-01-07
-**Total Timeline:** 15 weeks to full-featured portfolio
 **Current Status:** Batch 1.1 Complete - Ready for Batch 1.2 (Core Features)
 
 ---
@@ -12,7 +11,7 @@
 | Batch | Status | Phases Complete |
 |-------|--------|-----------------|
 | **Batch 1.1** - Infrastructure & Design System | ✅ Complete | 5/5 |
-| **Batch 1.2** - Core Features | ⚪ Not Started | 0/4 |
+| **Batch 1.2** - Core Features | 🟡 In Progress | 1/4 |
 | **Batch 1.3** - Content & Polish | ⚪ Not Started | 0/6 |
 | **Batch 2.1** - GitHub Auto-Scanner | ⚪ Not Started | 0/4 |
 | **Batch 2.2** - RAG Chat System | ⚪ Not Started | 0/4 |
@@ -20,47 +19,16 @@
 | **Batch 3.2** - Content Enhancement | ⚪ Not Started | 0/3 |
 | **Batch 4.1** - Polish & Optimization | ⚪ Not Started | 0/7 |
 
-**Overall Progress:** 5/37 phases complete (14%)
+**Overall Progress:** 6/37 phases complete (16%)
 
 ### Recently Completed
+- ✅ **Phase 1.2.1: Homepage Development** - Hero, Featured Projects, Skills, Social Proof, CTA sections
 - ✅ **Phase 1.1.4: Navigation & Layout Foundation** - Header, Footer, dark mode toggle, skip-to-content, SEO metadata
 - ✅ **Phase 1.1.5: Deployment Pipeline Setup** - Vercel config, GitHub Actions CI, environment templates
 - ✅ **Phase 1.1.3: Component Library Setup** - shadcn/ui components, layout components, Icon wrapper
-- ✅ **Phase 1.1.2: Design System Configuration** - HIG-inspired tokens, 8pt grid, typography scale, semantic colors, light/dark mode
-- ✅ **Phase 1.1.1: Project Scaffolding** - Next.js 14 project initialized with TypeScript, Tailwind CSS, ESLint, and Prettier
 
 ### Currently In Progress
-- 🔄 **Batch 1.2: Core Features** - Ready to start
-
----
-
-## Visual Timeline
-
-```
-Week 1-6: MVP FOUNDATION
-├─────────────────────────────────────────────────────────────┤
-│ Batch 1.1 (Weeks 1-2) │ Batch 1.2 (Weeks 3-4) │ Batch 1.3 (Weeks 5-6) │
-│ Infrastructure        │ Core Features          │ Content & Polish       │
-└─────────────────────────────────────────────────────────────┘
-
-Week 7-10: AI DIFFERENTIATION
-├─────────────────────────────────────────────┤
-│ Batch 2.1 (Weeks 7-8) │ Batch 2.2 (Weeks 9-10) │
-│ GitHub Auto-Scanner   │ RAG Chat System        │
-└─────────────────────────────────────────────┘
-
-Week 11-13: EXPERIENCE DEPTH
-├───────────────────────────────────┤
-│ Batch 3.1 (Weeks 11-12) │ Batch 3.2 (Week 13) │
-│ Experience Sections     │ Content Enhancement  │
-└───────────────────────────────────┘
-
-Week 14-15: POLISH & OPTIMIZATION
-├─────────────────────┤
-│ Batch 4.1 (Week 14-15) │
-│ SEO, Analytics, Testing │
-└─────────────────────┘
-```
+- 🔄 **Phase 1.2.2: Projects Section** - Ready to start
 
 ---
 
@@ -92,11 +60,10 @@ Week 14-15: POLISH & OPTIMIZATION
 
 ---
 
-## Batch 1.1: Infrastructure & Design System (Weeks 1-2)
+## Batch 1.1: Infrastructure & Design System
 
 **Status:** In Progress
 **Goal:** Establish technical foundation and design system
-**Effort:** 2 weeks
 **Parallel Execution:** All phases can run in parallel after Phase 1.1.1
 
 ---
@@ -104,7 +71,7 @@ Week 14-15: POLISH & OPTIMIZATION
 ### Phase 1.1.1: Project Scaffolding
 
 **Status:** ✅ Complete
-**Effort:** Small (4-6 hours)
+**Effort:** Small
 **Dependencies:** None
 
 **Tasks:**
@@ -151,7 +118,7 @@ Week 14-15: POLISH & OPTIMIZATION
 ### Phase 1.1.2: Design System Configuration
 
 **Status:** ✅ Complete
-**Effort:** Medium (12-16 hours)
+**Effort:** Medium
 **Dependencies:** Phase 1.1.1
 
 **Tasks:**
@@ -262,7 +229,7 @@ export default {
 ### Phase 1.1.3: Component Library Setup
 
 **Status:** ✅ Complete
-**Effort:** Medium (10-12 hours)
+**Effort:** Medium
 **Dependencies:** Phase 1.1.2
 
 **Tasks:**
@@ -310,7 +277,7 @@ export default {
 ### Phase 1.1.4: Navigation & Layout Foundation
 
 **Status:** ✅ Complete
-**Effort:** Medium (8-10 hours)
+**Effort:** Medium
 **Dependencies:** Phase 1.1.3
 
 **Tasks:**
@@ -347,7 +314,7 @@ export default {
 ### Phase 1.1.5: Deployment Pipeline Setup
 
 **Status:** ✅ Complete
-**Effort:** Small (4-6 hours)
+**Effort:** Small
 **Dependencies:** Phase 1.1.1
 
 **Tasks:**
@@ -397,29 +364,28 @@ GITHUB_TOKEN= (Batch 2)
 
 ---
 
-## Batch 1.2: Core Features (Weeks 3-4)
+## Batch 1.2: Core Features
 
-**Status:** Not Started
+**Status:** In Progress
 **Goal:** Implement core portfolio pages and functionality
-**Effort:** 2 weeks
 **Dependencies:** Batch 1.1 complete
 
 ---
 
 ### Phase 1.2.1: Homepage Development
 
-**Status:** Not Started
-**Effort:** Medium (12-14 hours)
+**Status:** ✅ Complete
+**Effort:** Medium
 **Dependencies:** Batch 1.1 complete
 
 **Tasks:**
-- [ ] Design and implement hero section with headline and CTA
-- [ ] Create featured projects section (3-4 projects)
-- [ ] Add skills/technologies section with icons
-- [ ] Implement scroll animations (subtle, performance-conscious)
-- [ ] Add social proof section (GitHub stats, testimonials placeholder)
-- [ ] Optimize images with Next.js Image component
-- [ ] Create mobile-responsive layout
+- [x] Design and implement hero section with headline and CTA
+- [x] Create featured projects section (3-4 projects)
+- [x] Add skills/technologies section with icons
+- [x] Implement scroll animations (subtle, performance-conscious)
+- [x] Add social proof section (GitHub stats, testimonials placeholder)
+- [x] Optimize images with Next.js Image component
+- [x] Create mobile-responsive layout
 
 **Done When:**
 - Hero section has compelling headline and CTA
@@ -444,7 +410,7 @@ GITHUB_TOKEN= (Batch 2)
 ### Phase 1.2.2: Projects Section
 
 **Status:** Not Started
-**Effort:** Medium (14-16 hours)
+**Effort:** Medium
 **Dependencies:** Batch 1.1 complete
 
 **Tasks:**
@@ -502,7 +468,7 @@ interface Project {
 ### Phase 1.2.3: CV Page & PDF Generation
 
 **Status:** Not Started
-**Effort:** Medium (12-14 hours)
+**Effort:** Medium
 **Dependencies:** Batch 1.1 complete
 
 **Tasks:**
@@ -566,7 +532,7 @@ interface CV {
 ### Phase 1.2.4: Blog Foundation
 
 **Status:** Not Started
-**Effort:** Medium (12-14 hours)
+**Effort:** Medium
 **Dependencies:** Batch 1.1 complete
 
 **Tasks:**
@@ -629,11 +595,10 @@ featured: true
 
 ---
 
-## Batch 1.3: Content & Polish (Weeks 5-6)
+## Batch 1.3: Content & Polish
 
 **Status:** Not Started
 **Goal:** Content creation, accessibility refinement, MVP launch
-**Effort:** 2 weeks
 **Dependencies:** Batch 1.2 complete
 
 ---
@@ -641,7 +606,7 @@ featured: true
 ### Phase 1.3.1: Content Creation
 
 **Status:** Not Started
-**Effort:** Medium (16-20 hours)
+**Effort:** Medium
 **Dependencies:** Batch 1.2 complete
 
 **Tasks:**
@@ -677,7 +642,7 @@ featured: true
 ### Phase 1.3.2: Accessibility Refinement
 
 **Status:** Not Started
-**Effort:** Small (8-10 hours)
+**Effort:** Small
 **Dependencies:** Batch 1.2 complete
 
 **Tasks:**
@@ -710,7 +675,7 @@ featured: true
 ### Phase 1.3.3: Performance Optimization
 
 **Status:** Not Started
-**Effort:** Medium (10-12 hours)
+**Effort:** Medium
 **Dependencies:** Batch 1.2 complete
 
 **Tasks:**
@@ -736,7 +701,7 @@ featured: true
 ### Phase 1.3.4: SEO Foundation
 
 **Status:** Not Started
-**Effort:** Small (6-8 hours)
+**Effort:** Small
 **Dependencies:** Batch 1.2 complete
 
 **Tasks:**
@@ -768,7 +733,7 @@ featured: true
 ### Phase 1.3.5: Contact & Social Integration
 
 **Status:** Not Started
-**Effort:** Small (6-8 hours)
+**Effort:** Small
 **Dependencies:** Batch 1.2 complete
 
 **Tasks:**
@@ -799,7 +764,7 @@ featured: true
 ### Phase 1.3.6: MVP Testing & Launch
 
 **Status:** Not Started
-**Effort:** Small (8-10 hours)
+**Effort:** Small
 **Dependencies:** All Phase 1.3 phases complete
 
 **Tasks:**
@@ -830,15 +795,12 @@ featured: true
 - [ ] MVP is live and publicly accessible
 - [ ] Portfolio link shared with professional network
 
-**MVP LAUNCH TARGET:** End of Week 6
-
 ---
 
-## Batch 2.1: GitHub Auto-Scanner (Weeks 7-8)
+## Batch 2.1: GitHub Auto-Scanner
 
 **Status:** Not Started
 **Goal:** Automate project discovery and content generation
-**Effort:** 2 weeks
 **Dependencies:** MVP launched (Batch 1 complete)
 
 ---
@@ -846,7 +808,7 @@ featured: true
 ### Phase 2.1.1: GitHub API Integration
 
 **Status:** Not Started
-**Effort:** Medium (10-12 hours)
+**Effort:** Medium
 **Dependencies:** None (parallel with Batch 1.3)
 
 **Tasks:**
@@ -881,7 +843,7 @@ featured: true
 ### Phase 2.1.2: LLM Summary Generation
 
 **Status:** Not Started
-**Effort:** Medium (12-14 hours)
+**Effort:** Medium
 **Dependencies:** Phase 2.1.1
 
 **Tasks:**
@@ -932,7 +894,7 @@ Generate a 150-word project summary for a portfolio website that:
 ### Phase 2.1.3: Scanner Workflow & UI
 
 **Status:** Not Started
-**Effort:** Medium (10-12 hours)
+**Effort:** Medium
 **Dependencies:** Phase 2.1.2
 
 **Tasks:**
@@ -970,7 +932,7 @@ Generate a 150-word project summary for a portfolio website that:
 ### Phase 2.1.4: Testing & Quality Assurance
 
 **Status:** Not Started
-**Effort:** Small (6-8 hours)
+**Effort:** Small
 **Dependencies:** Phase 2.1.3
 
 **Tasks:**
@@ -1001,11 +963,10 @@ Generate a 150-word project summary for a portfolio website that:
 
 ---
 
-## Batch 2.2: RAG Chat System (Weeks 9-10)
+## Batch 2.2: RAG Chat System
 
 **Status:** Not Started
 **Goal:** Build "Talk to My Portfolio" chat interface
-**Effort:** 2 weeks
 **Dependencies:** Batch 1 complete
 
 ---
@@ -1013,7 +974,7 @@ Generate a 150-word project summary for a portfolio website that:
 ### Phase 2.2.1: Vector Database Setup
 
 **Status:** Not Started
-**Effort:** Medium (10-12 hours)
+**Effort:** Medium
 **Dependencies:** None
 
 **Tasks:**
@@ -1063,7 +1024,7 @@ Metadata per chunk:
 ### Phase 2.2.2: RAG Pipeline Implementation
 
 **Status:** Not Started
-**Effort:** Medium (12-14 hours)
+**Effort:** Medium
 **Dependencies:** Phase 2.2.1
 
 **Tasks:**
@@ -1118,7 +1079,7 @@ Instructions:
 ### Phase 2.2.3: Chat UI Development
 
 **Status:** Not Started
-**Effort:** Medium (12-14 hours)
+**Effort:** Medium
 **Dependencies:** Phase 2.2.2
 
 **Tasks:**
@@ -1156,7 +1117,7 @@ Instructions:
 ### Phase 2.2.4: Testing & Quality Assurance
 
 **Status:** Not Started
-**Effort:** Small (8-10 hours)
+**Effort:** Small
 **Dependencies:** Phase 2.2.3
 
 **Tasks:**
@@ -1187,15 +1148,12 @@ Instructions:
 - [ ] Chat interaction rate >10% (target 15%)
 - [ ] No hallucinated information in responses
 
-**BATCH 2 COMPLETE TARGET:** End of Week 10
-
 ---
 
-## Batch 3.1: Experience Sections (Weeks 11-12)
+## Batch 3.1: Experience Sections
 
 **Status:** Not Started
 **Goal:** Add depth for senior role targeting
-**Effort:** 2 weeks
 **Dependencies:** Batch 2 complete
 
 ---
@@ -1203,7 +1161,7 @@ Instructions:
 ### Phase 3.1.1: Experience Page Structure
 
 **Status:** Not Started
-**Effort:** Medium (8-10 hours)
+**Effort:** Medium
 **Dependencies:** None
 
 **Tasks:**
@@ -1239,7 +1197,7 @@ Instructions:
 ### Phase 3.1.2: Volunteering Section
 
 **Status:** Not Started
-**Effort:** Small (4-6 hours)
+**Effort:** Small
 **Dependencies:** Phase 3.1.1
 
 **Tasks:**
@@ -1276,7 +1234,7 @@ interface VolunteerExperience {
 ### Phase 3.1.3: Teaching Experience Section
 
 **Status:** Not Started
-**Effort:** Small (4-6 hours)
+**Effort:** Small
 **Dependencies:** Phase 3.1.1
 
 **Tasks:**
@@ -1315,7 +1273,7 @@ interface TeachingExperience {
 ### Phase 3.1.4: Speaking Engagements Section
 
 **Status:** Not Started
-**Effort:** Small (6-8 hours)
+**Effort:** Small
 **Dependencies:** Phase 3.1.1
 
 **Tasks:**
@@ -1359,11 +1317,10 @@ interface SpeakingEngagement {
 
 ---
 
-## Batch 3.2: Content Enhancement (Week 13)
+## Batch 3.2: Content Enhancement
 
 **Status:** Not Started
 **Goal:** Enhance existing features with quality-of-life improvements
-**Effort:** 1 week
 **Dependencies:** Batch 3.1 complete
 
 ---
@@ -1371,7 +1328,7 @@ interface SpeakingEngagement {
 ### Phase 3.2.1: Blog Enhancements
 
 **Status:** Not Started
-**Effort:** Medium (8-10 hours)
+**Effort:** Medium
 **Dependencies:** None
 
 **Tasks:**
@@ -1406,7 +1363,7 @@ interface SpeakingEngagement {
 ### Phase 3.2.2: Project Enhancements
 
 **Status:** Not Started
-**Effort:** Medium (8-10 hours)
+**Effort:** Medium
 **Dependencies:** None
 
 **Tasks:**
@@ -1438,7 +1395,7 @@ interface SpeakingEngagement {
 ### Phase 3.2.3: Contact Enhancements
 
 **Status:** Not Started
-**Effort:** Small (4-6 hours)
+**Effort:** Small
 **Dependencies:** None
 
 **Tasks:**
@@ -1472,15 +1429,12 @@ interface SpeakingEngagement {
 - [ ] All enhancements are mobile-responsive
 - [ ] Performance remains high (Lighthouse > 90)
 
-**BATCH 3 COMPLETE TARGET:** End of Week 13
-
 ---
 
-## Batch 4.1: Polish & Optimization (Weeks 14-15)
+## Batch 4.1: Polish & Optimization
 
 **Status:** Not Started
 **Goal:** Production-ready optimization and launch preparation
-**Effort:** 2 weeks
 **Dependencies:** Batch 3 complete
 
 ---
@@ -1488,7 +1442,7 @@ interface SpeakingEngagement {
 ### Phase 4.1.1: SEO Optimization
 
 **Status:** Not Started
-**Effort:** Medium (8-10 hours)
+**Effort:** Medium
 **Dependencies:** None
 
 **Tasks:**
@@ -1522,7 +1476,7 @@ interface SpeakingEngagement {
 ### Phase 4.1.2: Analytics Integration
 
 **Status:** Not Started
-**Effort:** Small (6-8 hours)
+**Effort:** Small
 **Dependencies:** None
 
 **Tasks:**
@@ -1566,7 +1520,7 @@ interface SpeakingEngagement {
 ### Phase 4.1.3: Performance Optimization
 
 **Status:** Not Started
-**Effort:** Medium (10-12 hours)
+**Effort:** Medium
 **Dependencies:** None
 
 **Tasks:**
@@ -1591,7 +1545,7 @@ interface SpeakingEngagement {
 ### Phase 4.1.4: Error Tracking & Monitoring
 
 **Status:** Not Started
-**Effort:** Small (6-8 hours)
+**Effort:** Small
 **Dependencies:** None
 
 **Tasks:**
@@ -1624,7 +1578,7 @@ interface SpeakingEngagement {
 ### Phase 4.1.5: E2E Testing
 
 **Status:** Not Started
-**Effort:** Medium (10-12 hours)
+**Effort:** Medium
 **Dependencies:** None
 
 **Tasks:**
@@ -1678,7 +1632,7 @@ interface SpeakingEngagement {
 ### Phase 4.1.6: Documentation & Launch Prep
 
 **Status:** Not Started
-**Effort:** Small (6-8 hours)
+**Effort:** Small
 **Dependencies:** All Phase 4.1 phases complete
 
 **Tasks:**
@@ -1713,7 +1667,7 @@ interface SpeakingEngagement {
 ### Phase 4.1.7: Final Launch
 
 **Status:** Not Started
-**Effort:** Small (4-6 hours)
+**Effort:** Small
 **Dependencies:** All Phase 4.1 phases complete
 
 **Tasks:**
@@ -1744,8 +1698,6 @@ interface SpeakingEngagement {
 - [ ] Documentation is complete
 - [ ] Portfolio is live and promoted
 
-**FINAL LAUNCH TARGET:** End of Week 15
-
 ---
 
 ## Post-Launch Roadmap (Optional Future Work)
@@ -1758,23 +1710,19 @@ These features are deprioritized but can be added post-launch based on analytics
 - Commit history analysis
 - LLM-based case study generation
 - Manual editing workflow
-- **Effort:** 2 weeks
 
 **Phase F.2: Advanced Blog Features**
 - Newsletter integration (ConvertKit, Mailchimp)
 - Comment system (Disqus or Giscus)
 - Blog series/collections
-- **Effort:** 1 week
 
 **Phase F.3: Interactive Demos**
 - Embed live code demos (CodeSandbox, StackBlitz)
 - Interactive project walkthroughs
-- **Effort:** 1-2 weeks
 
 **Phase F.4: Internationalization**
 - Multi-language support (i18n)
 - Translated content
-- **Effort:** 2-3 weeks
 
 ---
 
@@ -1839,28 +1787,28 @@ Batch 4.1 (Polish) → Batch 3 complete
 
 ## Parallelization Opportunities
 
-**Week 1-2 (Batch 1.1):**
+**Batch 1.1:**
 - After Phase 1.1.1 completes, all other phases can run in parallel if multiple developers available
 
-**Week 3-4 (Batch 1.2):**
+**Batch 1.2:**
 - All four phases (Homepage, Projects, CV, Blog) can run in parallel
 
-**Week 5-6 (Batch 1.3):**
+**Batch 1.3:**
 - Content Creation, Accessibility, Performance, SEO, Contact can all run in parallel
 
-**Week 7-8 (Batch 2.1):**
+**Batch 2.1:**
 - GitHub Scanner work is independent
 
-**Week 9-10 (Batch 2.2):**
+**Batch 2.2:**
 - RAG Chat can run in parallel with GitHub Scanner if resources available
 
-**Week 11-12 (Batch 3.1):**
+**Batch 3.1:**
 - Volunteering, Teaching, Speaking sections can run in parallel after page structure is complete
 
-**Week 13 (Batch 3.2):**
+**Batch 3.2:**
 - All three enhancement phases can run in parallel
 
-**Week 14-15 (Batch 4.1):**
+**Batch 4.1:**
 - First five phases (SEO, Analytics, Performance, Error Tracking, E2E Testing) can run in parallel
 
 ---

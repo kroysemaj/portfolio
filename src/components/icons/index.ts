@@ -53,4 +53,8 @@ export {
   MapPin,
   User,
   Settings,
+  Star,
+  GitBranch,
+  Briefcase,
+  GraduationCap,
 } from 'lucide-react'
