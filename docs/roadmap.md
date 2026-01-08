@@ -1941,11 +1941,11 @@ feature-branch → PR → Preview Deploy → Code Review → Merge → Productio
 
 ## Conclusion
 
-This roadmap provides a comprehensive, actionable plan to build a production-ready AI-powered portfolio in 15 weeks. The phased approach allows for:
+This roadmap provides a comprehensive, actionable plan to build a production-ready AI-powered portfolio. The phased approach allows for:
 
-1. **Early value delivery** (MVP by Week 6)
-2. **Incremental AI feature addition** (Weeks 7-10)
-3. **Depth and polish** (Weeks 11-15)
+1. **Early value delivery** (MVP after Batch 1)
+2. **Incremental AI feature addition** (Batch 2)
+3. **Depth and polish** (Batches 3-4)
 4. **Clear success criteria** at each stage
 
 **Key Success Factors:**
@@ -1965,9 +1965,5 @@ This portfolio will serve as both a **job search tool** and **proof of technical
 ---
 
 **Total Phases:** 33
-**Total Effort:** ~15 weeks (solo developer)
-**Parallelization Potential:** 8-10 weeks with 2-3 developers
-**MVP Target:** Week 6
-**Full Launch Target:** Week 15
-
-**Document Length:** ~800 lines
+**MVP Target:** End of Batch 1
+**Full Launch Target:** End of Batch 4
