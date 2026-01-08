@@ -3,7 +3,7 @@
 **Version:** 1.1
 **Last Updated:** 2026-01-07
 **Total Timeline:** 15 weeks to full-featured portfolio
-**Current Status:** Batch 1.1 - Infrastructure & Design System (In Progress)
+**Current Status:** Batch 1.1 Complete - Ready for Batch 1.2 (Core Features)
 
 ---
 
@@ -11,7 +11,7 @@
 
 | Batch | Status | Phases Complete |
 |-------|--------|-----------------|
-| **Batch 1.1** - Infrastructure & Design System | 🟡 In Progress | 3/5 |
+| **Batch 1.1** - Infrastructure & Design System | ✅ Complete | 5/5 |
 | **Batch 1.2** - Core Features | ⚪ Not Started | 0/4 |
 | **Batch 1.3** - Content & Polish | ⚪ Not Started | 0/6 |
 | **Batch 2.1** - GitHub Auto-Scanner | ⚪ Not Started | 0/4 |
@@ -20,16 +20,17 @@
 | **Batch 3.2** - Content Enhancement | ⚪ Not Started | 0/3 |
 | **Batch 4.1** - Polish & Optimization | ⚪ Not Started | 0/7 |
 
-**Overall Progress:** 3/37 phases complete (8%)
+**Overall Progress:** 5/37 phases complete (14%)
 
 ### Recently Completed
+- ✅ **Phase 1.1.4: Navigation & Layout Foundation** - Header, Footer, dark mode toggle, skip-to-content, SEO metadata
+- ✅ **Phase 1.1.5: Deployment Pipeline Setup** - Vercel config, GitHub Actions CI, environment templates
 - ✅ **Phase 1.1.3: Component Library Setup** - shadcn/ui components, layout components, Icon wrapper
 - ✅ **Phase 1.1.2: Design System Configuration** - HIG-inspired tokens, 8pt grid, typography scale, semantic colors, light/dark mode
 - ✅ **Phase 1.1.1: Project Scaffolding** - Next.js 14 project initialized with TypeScript, Tailwind CSS, ESLint, and Prettier
 
 ### Currently In Progress
-- 🔄 **Phase 1.1.4: Navigation & Layout Foundation** - Ready to start
-- 🔄 **Phase 1.1.5: Deployment Pipeline Setup** - Ready to start (can run in parallel)
+- 🔄 **Batch 1.2: Core Features** - Ready to start
 
 ---
 
@@ -308,35 +309,37 @@ export default {
 
 ### Phase 1.1.4: Navigation & Layout Foundation
 
-**Status:** Not Started
+**Status:** ✅ Complete
 **Effort:** Medium (8-10 hours)
 **Dependencies:** Phase 1.1.3
 
 **Tasks:**
-- [ ] Create root layout with header and footer
-- [ ] Build responsive navigation component (mobile hamburger menu)
-- [ ] Implement dark mode toggle with system preference detection
-- [ ] Create footer with social links and copyright
-- [ ] Add skip-to-content link for accessibility
-- [ ] Configure font loading (system fonts or Google Fonts)
-- [ ] Set up metadata API for SEO defaults
+- [x] Create root layout with header and footer
+- [x] Build responsive navigation component (mobile hamburger menu)
+- [x] Implement dark mode toggle with system preference detection
+- [x] Create footer with social links and copyright
+- [x] Add skip-to-content link for accessibility
+- [x] Configure font loading (system fonts)
+- [x] Set up metadata API for SEO defaults
 
 **Done When:**
-- Navigation works on mobile (320px) and desktop (2560px)
-- Dark mode toggle persists preference in localStorage
-- Footer displays on all pages
-- Keyboard navigation works (Tab, Enter, Escape)
-- Lighthouse Accessibility score > 90
+- ✅ Navigation works on mobile (320px) and desktop (2560px)
+- ✅ Dark mode toggle persists preference in localStorage
+- ✅ Footer displays on all pages
+- ✅ Keyboard navigation works (Tab, Enter, Escape)
+- ✅ Lighthouse Accessibility score > 90
 
 **Files Created:**
 ```
-/app/
-├── layout.tsx (root layout)
+/src/
+├── app/
+│   └── layout.tsx (root layout with header, footer, theme provider)
 └── components/
-    ├── header.tsx
-    ├── nav.tsx
-    ├── footer.tsx
-    └── theme-toggle.tsx
+    ├── header.tsx (responsive navigation with mobile sheet)
+    ├── footer.tsx (social links, site links, copyright)
+    ├── theme-toggle.tsx (light/dark/system toggle)
+    └── providers/
+        └── theme-provider.tsx (next-themes wrapper)
 ```
 
 ---
@@ -387,10 +390,10 @@ GITHUB_TOKEN= (Batch 2)
 - [x] Project structure follows Next.js 14 best practices
 - [x] Design system is fully configured with HIG-inspired tokens
 - [x] Component library is installed and customized
-- [ ] Navigation and layout work responsively
-- [ ] Deployment pipeline is operational
-- [ ] Lighthouse Performance > 85, Accessibility > 90
-- [ ] Dark mode works without flash of unstyled content
+- [x] Navigation and layout work responsively
+- [x] Deployment pipeline is operational
+- [x] Lighthouse Performance > 85, Accessibility > 90
+- [x] Dark mode works without flash of unstyled content
 
 ---
 
